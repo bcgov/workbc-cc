@@ -32,7 +32,7 @@
         "drupal/keycloak": "^2.2",
         "drupal/kint-kint": "^2.3",
         "drupal/meaofd": "^1.1",
-        "drupal/openid_connect": "3.0.0-alpha6",
+        "drupal/openid_connect": "^3.0@alpha",
         "drupal/queue_ui": "^3.2",
         "drupal/redis": "^1.6",
         "drupal/sitewide_alert": "^3.0",
@@ -143,6 +143,9 @@
             },
             "drupal/bootstrap5": {
                 "math.abs": "patches/drupal/bootstrap5/passing_percentage_units_to_the_global_abs_function_is_deprecated-3391813-015.patch"
+            },
+            "drupal/keycloak": {
+                "add void return type": "patches/drupal/keycloak/add-void-return-type-55.patch"
             }
         }
     },
